@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MIÉRCOLES 15 DE JULIO DEL 2026 — CUANDO LA NOCHE ABRAZA EL MUNDO</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+background:
+radial-gradient(circle at top,#34235d 0%,#12081f 35%,#09040f 70%,#020103 100%);
+
+overflow-x:hidden;
+font-family:'Montserrat',sans-serif;
+color:#fff;
+position:relative;
+
+}
+
+/*==============================
+ESTRELLAS
+==============================*/
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+left:0;
+top:0;
+
+width:100%;
+height:100%;
+
+background-image:
+
+radial-gradient(white 1px,transparent 1px),
+radial-gradient(#ffd6ff 1.4px,transparent 1.4px),
+radial-gradient(#fff8c9 1.5px,transparent 1.5px),
+radial-gradient(#cfd8ff 1px,transparent 1px);
+
+background-size:
+170px 170px,
+250px 250px,
+320px 320px,
+420px 420px;
+
+animation:starsMove 140s linear infinite;
+
+opacity:.45;
+
+pointer-events:none;
+
+z-index:-10;
+
+}
+
+@keyframes starsMove{
+
+from{
+transform:translateY(0);
+}
+
+to{
+transform:translateY(-1000px);
+}
+
+}
+
+/*==============================
+AURORA
+==============================*/
+
+.aurora{
+
+position:fixed;
+
+width:900px;
+height:900px;
+
+border-radius:50%;
+
+filter:blur(120px);
+
+opacity:.18;
+
+pointer-events:none;
+
+mix-blend-mode:screen;
+
+}
+
+.a1{
+
+top:-250px;
+left:-200px;
+
+background:#8c52ff;
+
+animation:floatAurora1 15s ease-in-out infinite;
+
+}
+
+.a2{
+
+right:-280px;
+bottom:-250px;
+
+background:#ff4fc7;
+
+animation:floatAurora2 18s ease-in-out infinite;
+
+}
+
+.a3{
+
+top:40%;
+left:40%;
+
+background:#5fd7ff;
+
+opacity:.10;
+
+animation:floatAurora3 20s ease-in-out infinite;
+
+}
+
+@keyframes floatAurora1{
+
+50%{
+
+transform:
+translate(120px,90px)
+scale(1.2);
+
+}
+
+}
+
+@keyframes floatAurora2{
+
+50%{
+
+transform:
+translate(-120px,-80px)
+scale(.8);
+
+}
+
+}
+
+@keyframes floatAurora3{
+
+50%{
+
+transform:
+translate(-80px,100px)
+scale(1.3);
+
+}
+
+}
+
+/*==============================
+PARTÍCULAS
+==============================*/
+
+.particle{
+
+position:fixed;
+
+border-radius:50%;
+
+pointer-events:none;
+
+opacity:.8;
+
+animation:particleFloat linear infinite;
+
+}
+
+.p1{
+
+width:7px;
+height:7px;
+
+background:#fff;
+
+left:4%;
+bottom:-40px;
+
+animation-duration:14s;
+animation-delay:0s;
+
+}
+
+.p2{
+
+width:12px;
+height:12px;
+
+background:#ffaad9;
+
+left:12%;
+
+bottom:-50px;
+
+animation-duration:18s;
+animation-delay:2s;
+
+}
+
+.p3{
+
+width:6px;
+height:6px;
+
+background:#fff3ae;
+
+left:22%;
+
+bottom:-30px;
+
+animation-duration:13s;
+animation-delay:4s;
+
+}
+
+.p4{
+
+width:9px;
+height:9px;
+
+background:#a6d8ff;
+
+left:32%;
+
+bottom:-60px;
+
+animation-duration:19s;
+animation-delay:5s;
+
+}
+
+.p5{
+
+width:13px;
+height:13px;
+
+background:#ffd5ef;
+
+left:45%;
+
+bottom:-40px;
+
+animation-duration:17s;
+animation-delay:1s;
+
+}
+
+.p6{
+
+width:7px;
+height:7px;
+
+background:white;
+
+left:58%;
+
+bottom:-40px;
+
+animation-duration:15s;
+animation-delay:7s;
+
+}
+
+.p7{
+
+width:10px;
+height:10px;
+
+background:#ffe2c2;
+
+left:67%;
+
+bottom:-30px;
+
+animation-duration:18s;
+animation-delay:3s;
+
+}
+
+.p8{
+
+width:8px;
+height:8px;
+
+background:#d4beff;
+
+left:76%;
+
+bottom:-30px;
+
+animation-duration:14s;
+animation-delay:6s;
+
+}
+
+.p9{
+
+width:11px;
+height:11px;
+
+background:#ffffff;
+
+left:88%;
+
+bottom:-40px;
+
+animation-duration:20s;
+animation-delay:4s;
+
+}
+
+.p10{
+
+width:8px;
+height:8px;
+
+background:#ffb7dc;
+
+left:96%;
+
+bottom:-50px;
+
+animation-duration:15s;
+animation-delay:8s;
+
+}
+
+@keyframes particleFloat{
+
+0%{
+
+transform:
+translateY(0)
+translateX(0)
+scale(.5);
+
+opacity:0;
+
+}
+
+15%{
+
+opacity:.9;
+
+}
+
+80%{
+
+opacity:.8;
+
+}
+
+100%{
+
+transform:
+translateY(-120vh)
+translateX(80px)
+scale(1.4);
+
+opacity:0;
+
+}
+
+}
+
+/*==============================
+CORAZONES
+==============================*/
+
+.heart{
+
+position:fixed;
+
+font-size:24px;
+
+opacity:.18;
+
+pointer-events:none;
+
+animation:heartRise linear infinite;
+
+filter:drop-shadow(0 0 12px #ff4fa7);
+
+}
+
+.h1{left:8%;animation-duration:22s;animation-delay:2s;}
+.h2{left:28%;animation-duration:18s;animation-delay:8s;}
+.h3{left:47%;animation-duration:24s;animation-delay:5s;}
+.h4{left:65%;animation-duration:20s;animation-delay:10s;}
+.h5{left:88%;animation-duration:23s;animation-delay:0s;}
+
+@keyframes heartRise{
+
+0%{
+
+bottom:-10%;
+transform:rotate(0deg) scale(.5);
+
+}
+
+100%{
+
+bottom:120%;
+transform:rotate(360deg) translateX(70px) scale(1.5);
+
+}
+
+}
+
+/*==============================
+LUNA
+==============================*/
+
+.moon{
+
+position:absolute;
+
+top:80px;
+right:120px;
+
+width:180px;
+height:180px;
+
+border-radius:50%;
+
+background:
+
+radial-gradient(circle at 35% 35%,
+#fff,
+#fff8d7 35%,
+#ffeeb2 70%,
+#d4b971 100%);
+
+box-shadow:
+
+0 0 40px #fff,
+0 0 100px #ffeab0,
+0 0 180px rgba(255,230,180,.4);
+
+animation:moonFloat 9s ease-in-out infinite;
+
+}
+
+.moon::after{
+
+content:"";
+
+position:absolute;
+
+left:35px;
+top:50px;
+
+width:25px;
+height:25px;
+
+border-radius:50%;
+
+background:rgba(210,180,120,.25);
+
+box-shadow:
+55px 30px rgba(210,180,120,.18),
+80px -10px rgba(210,180,120,.12);
+
+}
+
+@keyframes moonFloat{
+
+50%{
+
+transform:translateY(-18px);
+
+}
+
+}
+
+/*==============================
+CONTENEDOR
+==============================*/
+
+.wrapper{
+
+width:min(940px,92%);
+
+margin:auto;
+
+padding-top:140px;
+padding-bottom:120px;
+
+position:relative;
+
+}
+
+.book{
+
+background:rgba(255,255,255,.05);
+
+backdrop-filter:blur(16px);
+
+border:1px solid rgba(255,255,255,.15);
+
+border-radius:38px;
+
+padding:80px;
+
+box-shadow:
+
+0 0 40px rgba(255,255,255,.08),
+0 0 100px rgba(197,123,255,.12);
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.book::before{
+
+content:"";
+
+position:absolute;
+
+inset:0;
+
+background:
+
+linear-gradient(120deg,
+transparent,
+rgba(255,255,255,.04),
+transparent);
+
+animation:shine 9s linear infinite;
+
+}
+
+@keyframes shine{
+
+from{
+
+transform:translateX(-120%);
+
+}
+
+to{
+
+transform:translateX(120%);
+
+}
+
+}
+
+  .next-question{
+    margin:90px auto 40px;
+    text-align:center;
+    font-family:'Cinzel',serif;
+    font-size:1.2rem;
+    letter-spacing:2px;
+    color:#ffe5b3;
+    text-shadow:
+        0 0 12px rgba(255,225,170,.5),
+        0 0 25px rgba(255,160,210,.3);
+    animation:questionGlow 3s ease-in-out infinite;
+}
+
+@keyframes questionGlow{
+    50%{
+        opacity:.65;
+        transform:translateY(-3px);
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="aurora a1"></div>
+<div class="aurora a2"></div>
+<div class="aurora a3"></div>
+
+<div class="particle p1"></div>
+<div class="particle p2"></div>
+<div class="particle p3"></div>
+<div class="particle p4"></div>
+<div class="particle p5"></div>
+<div class="particle p6"></div>
+<div class="particle p7"></div>
+<div class="particle p8"></div>
+<div class="particle p9"></div>
+<div class="particle p10"></div>
+
+<div class="heart h1">❤</div>
+<div class="heart h2">❤</div>
+<div class="heart h3">❤</div>
+<div class="heart h4">❤</div>
+<div class="heart h5">❤</div>
+
+<div class="moon"></div>
+
+<div class="wrapper">
+
+<div class="book">
+
+<div class="frame"></div>
+
+<div class="corner c1"></div>
+<div class="corner c2"></div>
+<div class="corner c3"></div>
+<div class="corner c4"></div>
+
+<section class="cover">
+
+<div class="small-title">
+POEMA DE AMOR
+</div>
+
+<h1 class="main-title">
+CUANDO LA NOCHE<br>
+ABRAZA EL MUNDO,<br>
+MI ALMA SOLO SABE<br>
+ABRAZARTE A TI
+</h1>
+
+<div class="date">
+MIÉRCOLES 15 DE JULIO DEL 2026 — POR LA NOCHE
+</div>
+
+<div class="dedication">
+Para mi princesa hermosa ❤️
+</div>
+
+</section>
+
+<section class="poem">
+
+<p class="highlight">
+    Hay noches que parecen hechas únicamente para pensar en la persona que más amamos, y esta es una de ellas. El cielo puede llenarse de estrellas, la luna puede presumir toda su belleza y el viento puede recorrer cada rincón del mundo... pero nada de eso consigue ocupar el lugar que tú has construido dentro de mi corazón.
+</p>
+
+<p>
+    Porque desde que llegaste a mi vida, el amor dejó de ser una palabra bonita y se convirtió en el latido que le da sentido a cada uno de mis días.
+</p>
+
+<p class="highlight">
+    <strong>Te amo con una intensidad que no sabía que existía.</strong>
+</p>
+
+<p>
+    Te amo de esa manera que no necesita hacer ruido para ser inmensa, porque incluso en silencio mi corazón pronuncia tu nombre una y otra vez. Te amo cuando sonríes, cuando sueñas, cuando me hablas, cuando guardas silencio y hasta cuando la distancia intenta robarnos un abrazo.
+</p>
+
+<p>
+    Cada noche descubro una razón nueva para enamorarme todavía más de ti.
+</p>
+
+<p>
+    A veces me pregunto cómo fue posible que entre millones de personas el destino decidiera cruzar nuestros caminos. Y mientras más lo pienso, más agradecido me siento. Porque si pudiera volver a empezar mi vida desde cero, volvería a buscarte una y mil veces, esperando el momento exacto en el que nuestros ojos se encontraran otra vez.
+</p>
+
+<p class="quote">
+    Eres mi casualidad favorita...
+</p>
+
+<p class="quote">
+    Mi coincidencia más hermosa...
+</p>
+
+<p class="quote">
+    Mi milagro cotidiano.
+</p>
+
+<p>
+    Si algún día alguien me preguntara cómo se siente amar de verdad, simplemente hablaría de ti. Contaría que existe una mujer capaz de convertir mis días comunes en recuerdos inolvidables. Les diría que conocí unos ojos donde quiero perderme para siempre y un corazón donde encontré el hogar que jamás imaginé encontrar.
+</p>
+
+<p>
+    Contigo aprendí que el amor verdadero no se mide por la cantidad de regalos, sino por la forma en que dos corazones se eligen todos los días.
+</p>
+
+<p class="highlight"><strong>Y yo...</strong></p>
+
+<p class="highlight"><strong>Hoy vuelvo a elegirte.</strong></p>
+
+<p class="highlight"><strong>Mañana volveré a elegirte.</strong></p>
+
+<p>
+    Y cada mañana que Dios me permita despertar, volveré a enamorarme de ti como si fuera la primera vez.
+</p>
+
+<p class="highlight">
+    <strong>Quisiera abrazarte esta misma noche.</strong>
+</p>
+
+<p>
+    Cerrar los ojos mientras siento tu cabeza descansar sobre mi pecho y quedarme escuchando el sonido de tu respiración como si fuera la melodía más hermosa que existe.
+</p>
+
+<p>
+    Quisiera tomar tu mano, acariciar lentamente tus dedos y decirte bajito que nunca estás sola, porque incluso cuando la distancia nos obliga a esperar, mi corazón siempre camina al lado del tuyo.
+</p>
+
+<p>
+    Si pudiera pedir un deseo, no pediría riquezas, ni fama, ni suerte.
+</p>
+
+<p class="quote">Pediría tiempo.</p>
+
+<p class="quote">Muchísimo tiempo.</p>
+
+<p class="quote">
+    Una vida entera para seguir escribiendo nuestra historia.
+</p>
+
+<p class="quote">
+    Miles de amaneceres para decirte "buenos días".
+</p>
+
+<p class="quote">
+    Miles de noches para decirte "descansa, mi amor".
+</p>
+
+<p class="quote">
+    Miles de abrazos que nunca tengan prisa por terminar.
+</p>
+
+<p class="quote">
+    Miles de besos capaces de borrar cualquier tristeza.
+</p>
+
+<p class="highlight">
+    <strong>Porque mi mayor sueño nunca ha sido tenerlo todo...</strong>
+</p>
+
+<p class="love">
+    Mi mayor sueño siempre has sido tú.
+</p>
+
+<p>
+    Prometo seguir cuidando este amor con todo lo que soy.
+</p>
+
+<p>
+    Prometo seguir aprendiendo, seguir creciendo y seguir convirtiéndome en alguien que merezca la inmensa fortuna de caminar a tu lado.
+</p>
+
+<p>
+    Y si algún día la vida vuelve a ponernos pruebas difíciles, quiero que recuerdes algo:
+</p>
+
+<p class="highlight">
+    <strong>Jamás dejaré de luchar por nosotros.</strong>
+</p>
+
+<p class="highlight">
+    <strong>Jamás dejaré que las dificultades sean más grandes que el amor que siento por ti.</strong>
+</p>
+
+<p>
+    Porque tú eres esa persona por la que vale la pena esperar, insistir, creer y soñar.
+</p>
+
+<p>
+    Esta noche levanto la mirada hacia el cielo y sonrío.
+</p>
+
+<p class="quote">
+    No porque las estrellas sean especialmente brillantes...
+</p>
+
+<p>
+    Sino porque sé que, en algún lugar, existe la mujer que cambió mi mundo para siempre.
+</p>
+
+<p>
+    La mujer que convirtió mi corazón en un lugar mucho más bonito.
+</p>
+
+<p>
+    La mujer que me enseñó que amar también significa admirar, respetar, cuidar y permanecer.
+</p>
+
+<p class="quote">Gracias por existir.</p>
+
+<p class="quote">Gracias por regalarme tu amor.</p>
+
+<p>
+    Gracias por hacerme sentir el hombre más afortunado cuando me permites llamarte <strong>mi princesa</strong>.
+</p>
+
+<p>
+    Ojalá pudieras ver cómo late mi corazón cada vez que pienso en ti.
+</p>
+
+<p>
+    Descubrirías que, entre todos esos latidos, hay uno que nunca cambia...
+</p>
+
+<p class="highlight">
+    <strong>Todos dicen exactamente lo mismo.</strong>
+</p>
+
+<p class="love">
+    Te amo.
+</p>
+
+<p class="quote">
+    Y volverán a decirlo mañana.
+</p>
+
+<p class="quote">
+    Y la noche siguiente.
+</p>
+
+<p class="quote">
+    Y durante todos los años que el destino nos permita compartir.
+</p>
+
+<p>
+    Porque mientras exista un solo latido dentro de mi pecho, habrá un amor inmenso pronunciando tu nombre con la misma fuerza, con la misma ternura y con la misma pasión con la que hoy termina esta carta.
+</p>
+
+<p class="highlight">
+    <strong>Buenas noches, mi amor.</strong>
+</p>
+
+<p>
+    Que Dios cuide tus sueños, abrace tu corazón y permita que muy pronto llegue el día en que ya no tengamos que despedirnos al caer la noche, porque estaremos durmiendo abrazados, escribiendo con nuestra propia vida el capítulo más hermoso que el amor haya conocido jamás.
+</p>
+
+
+</section>
+
+<div class="love">
+<strong>Te amo infinitamente, hoy, mañana y por toda la eternidad.</strong>
+ 
+</div>
+
+<div class="seal">
+
+<div class="circle">
+
+<span>🤍</span>
+
+<span>
+UN SOLO<br>
+CORAZÓN<br>
+PARA TODA<br>
+LA VIDA
+</span>
+
+</div>
+
+</div>
+
+  
+<div class="next-question">
+    💞 ¿Aún me permites caminar a tu lado?
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+document.addEventListener("mousemove",e=>{
+
+const glow=document.createElement("div");
+
+glow.style.position="fixed";
+glow.style.left=e.clientX+"px";
+glow.style.top=e.clientY+"px";
+glow.style.width="8px";
+glow.style.height="8px";
+glow.style.borderRadius="50%";
+glow.style.pointerEvents="none";
+glow.style.background="white";
+glow.style.boxShadow="0 0 18px white";
+glow.style.opacity=".9";
+glow.style.zIndex="999";
+
+document.body.appendChild(glow);
+
+glow.animate([
+{
+transform:"scale(1)",
+opacity:1
+},
+{
+transform:"scale(5)",
+opacity:0
+}
+],{
+duration:900,
+easing:"ease-out"
+});
+
+setTimeout(()=>{
+glow.remove();
+},900);
+
+});
+
+const phrases=[
+"Te amo ❤️",
+"Eres mi hogar ✨",
+"Siempre tú 🌙",
+"Mi princesa 💖",
+"Por siempre 🤍"
+];
+
+setInterval(()=>{
+
+const s=document.createElement("span");
+
+s.innerHTML=phrases[Math.floor(Math.random()*phrases.length)];
+
+s.style.position="fixed";
+s.style.left=Math.random()*100+"vw";
+s.style.bottom="-40px";
+s.style.fontFamily="'Cinzel',serif";
+s.style.fontSize=(14+Math.random()*12)+"px";
+s.style.color="rgba(255,220,240,.75)";
+s.style.pointerEvents="none";
+s.style.zIndex="50";
+
+document.body.appendChild(s);
+
+s.animate([
+{
+transform:"translateY(0)",
+opacity:0
+},
+{
+opacity:1,
+offset:.2
+},
+{
+transform:"translateY(-120vh)",
+opacity:0
+}
+],{
+duration:14000,
+easing:"linear"
+});
+
+setTimeout(()=>{
+s.remove();
+},14000);
+
+},1800);
+
+</script>
+
+</body>
+
+</html>
